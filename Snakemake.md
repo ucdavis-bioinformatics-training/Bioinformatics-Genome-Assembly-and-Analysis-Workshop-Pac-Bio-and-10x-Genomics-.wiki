@@ -11,5 +11,5 @@ https://bitbucket.org/snakemake/snakemake/wiki/Home
 1. Snakemake can submit, track, and cope with cluster computing errors.
 2. Snakemake scripts are 100% reproducible. 
 3. Snakemake IS documentation for what you've done.  
-
+4. Did I mention Snakemake does scatter gather cluster computing? 
 
